@@ -35,6 +35,7 @@ Awesome AI Tools of the Future
 - [Runway](https://runwayml.com)
 - [HeyGen](https://www.heygen.com)
 - [Pika](https://www.pika.art)
+- [LobbyClip](https://www.lobbyclip.com/) - Paired-photo duo clips for friends, couples or pets; paid video generation with separate free photo-layout PNG downloads.
 - [VEED.IO](https://www.veed.io)
 - [videos.social](https://videos.social/?utm_source=lvwzhen-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, editing, generation, and assembly from editable plan.json timelines.
